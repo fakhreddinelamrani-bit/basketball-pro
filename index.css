@@ -1,0 +1,81 @@
+@font-face {
+    font-family: 'digital-clock';
+    src: url(fonts/technology.bold.ttf);
+}
+
+
+body {
+    margin: 0;
+    background-image: url(images/baskteball2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    text-align: center;
+    user-select: none;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 600px;
+    background-color: #001d3d;
+    border-radius: 10px;
+    border-bottom: 8px solid #780000;
+    margin: 30px auto 0;
+    height: 450px;
+    margin-bottom: 60px;
+}
+
+h3 {
+    color: white;
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+}
+
+.result {
+    width: 210px;
+    height: 200px;
+    color: #ef233c;
+    background-color: black;
+    font-family: 'digital-clock';
+    border-radius: 10px;
+    font-size: 170px;
+    margin-top: 5px;
+    margin-bottom: 50px;
+}
+
+button:focus {
+    outline: none !important;
+}
+
+.plus {
+    font-family: 'digital-clock';
+    color: whitesmoke;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+    background-color: transparent;
+    padding: 15px; 
+    font-size: 20px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+#reset {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 24px;
+    border: 2px solid grey;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 50px;
+    margin-top: -20px;
+}
